@@ -2,7 +2,7 @@
 
 This repository contains an empirical research paper analyzing the drivers of electoral support for populist radical-right parties in Western Europe, specifically focusing on the United Kingdom and the Netherlands. 
 
-The project was awarded a **First-Class (83%) grade** at the University of the West of Scotland.
+The project was awarded a **First-Class (70%) A3 grade** at the University of the West of Scotland.
 
 ## 📊 Overview & Methodology
 * **Dataset:** European Social Survey (ESS) cumulative microdata (2002–2018).
